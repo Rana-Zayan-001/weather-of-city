@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+   <body style="background:#1e272e; color:#d2dae2; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; display: flex; flex-direction: column; align-items: center; padding: 2rem;">
+
+
+<body>
+     <h1 style="color: #f1f2f6; margin-bottom: 1.5rem; text-align: center;">Weather in Your City</h1>
+
+
+   <form onsubmit="getwather(); return false;" style="display: flex; gap: 0.5rem; margin-bottom: 2rem;">
+
+       <input type="text" placeholder="Enter City To Get Weather" name="cityname" id="cityname" 
+style="padding: 0.5rem 1rem; border: none; border-radius: 4px; font-size: 1rem; width: 250px; background-color: #2f3640; color: #f5f6fa;">
+
+        <button style="padding: 0.5rem 1rem; background-color: #3742fa; color: white; border: none; border-radius: 4px; font-size: 1rem; cursor: pointer;">
+    get
+</button>
+
+    </form>
+    <div id="result"></div>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="./index.js"></script>
+</body>
+</html>
